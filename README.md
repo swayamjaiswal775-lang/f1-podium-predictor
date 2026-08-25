@@ -2,7 +2,7 @@
 
 A gradient-boosted machine learning model that predicts a Formula 1 driver's odds of a top-3 finish — trained on 70+ years of real race data, validated across five independent held-out seasons, and served through a browser app that runs the actual trained model client-side.
 
-**[▶ Try the live app](./app/index.html)** — open in any browser, no server required.
+   **[▶ Try the live app](https://swayamjaiswal775-lang.github.io/f1-podium-predictor/app/)** — open in any browser, no server required.
 
 ![App screenshot](./assets/app_screenshot.png)
 
